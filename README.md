@@ -1,4 +1,4 @@
-# Student Exercise — KNN and K-Means
+# KNN and K-Means
 
 ## What I Did
 Used KNN to classify Iris flowers, and K-Means to discover groups in unlabeled data.
